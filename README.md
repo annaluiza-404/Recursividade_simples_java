@@ -9,7 +9,7 @@ class Fatorial{
         if(n==1){
             return 1;
         }else{
-            result=factR(n-1)*n;      //utizada de recursividade
+            result=factR(n-1)*n;      //utiliza recursividade
             return result;
         }
     }
